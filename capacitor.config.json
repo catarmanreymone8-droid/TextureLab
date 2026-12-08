@@ -1,0 +1,6 @@
+{
+  "appId": "com.texturelab.learn",
+  "appName": "TextureLab",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

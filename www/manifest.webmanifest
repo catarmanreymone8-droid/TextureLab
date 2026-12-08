@@ -1,0 +1,14 @@
+{
+  "name": "TextureLab",
+  "short_name": "TextureLab",
+  "description": "Free lessons for learning Minecraft Bedrock resource packs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaf7ff",
+  "theme_color": "#eaf7ff",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

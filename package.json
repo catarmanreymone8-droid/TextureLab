@@ -1,0 +1,16 @@
+{
+  "name": "texturelab",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Free lessons for Minecraft Bedrock resource packs",
+  "scripts": {
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.3",
+    "@capacitor/core": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}
